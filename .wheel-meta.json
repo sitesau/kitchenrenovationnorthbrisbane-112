@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1147,
+  "structure": "umbrella",
+  "slug": "kitchenrenovationnorthbrisbane-112",
+  "project": "kitchen-renovations-north-brisbane-council-and-approvals-a0daac",
+  "parent_t1_ref": "kitchenrenovationnorthbrisbane-155",
+  "node_role": "feeder",
+  "money_target": "kitchenrenovationnorthbrisbane.com.au",
+  "primary_kw": "kitchen renovations north brisbane council and approvals",
+  "intended_url": "https://aumedia.neocities.org/kitchen-renovations-north-brisbane-council-and-approvals-a0daac/",
+  "tier": "T2",
+  "writeback_nonce": "b13ecea9b1a686b7",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/kitchenrenovationnorthbrisbane-155/",
+      "anchor": "this guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "generic"
+    }
+  ]
+}
